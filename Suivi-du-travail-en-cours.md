@@ -11,14 +11,14 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 - book/page_creation             par naabys et dot-i-fy
 - book/from_flat_php_to_symfony2 par saadtazi (2011-07-16)
 - book/installation              par gscorpio
-- book/stable_api                par saadtazi (2011-07-16)
 - book/templating                par gscorpio
-- book/testing                   par skeud
+
 
 ## Traductions terminées, à relire
 
 - quick_tour/the_view
-
+- book/stable_api                par saadtazi (2011-07-16)
+- book/testing                   par skeud
 
 ## Traductions finalisées
 
