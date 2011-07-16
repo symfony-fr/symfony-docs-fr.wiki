@@ -8,6 +8,7 @@ Tous les documents qui n'apparaissent pas ci-dessous restent à traduire.
 
 Ces documents sont pris en charge par une personne et sont donc en cours de traduction.
 
+- book/http_fundamentals         par skeud (2011-07-16)
 - book/page_creation             par naabys et dot-i-fy
 - book/from_flat_php_to_symfony2 par saadtazi (2011-07-16)
 - book/installation              par gscorpio
@@ -18,7 +19,7 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 
 - quick_tour/the_view
 - book/stable_api                par saadtazi (2011-07-16)
-- book/testing                   par skeud
+- book/testing                   par skeud (2011-07-16)
 
 ## Traductions finalisées
 
