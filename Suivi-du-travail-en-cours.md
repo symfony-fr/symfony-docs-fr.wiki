@@ -11,6 +11,7 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 - book/page_creation            par naabys et dot-i-fy
 - book/installation             par gscorpio
 - book/templating               par gscorpio
+- book/stable_api               par saadtazi
 - book/testing                  par skeud
 
 ## Traductions terminées, à relire
