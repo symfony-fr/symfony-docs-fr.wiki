@@ -10,7 +10,7 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 
 - book/http_fundamentals         par skeud (2011-07-16)
 - book/page_creation             par naabys et dot-i-fy
-- book/from_flat_php_to_symfony2 par saadtazi (2011-07-16)
+
 - book/installation              par gscorpio
 - book/templating                par gscorpio
 
@@ -25,7 +25,8 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 
 Ces documents sont finalisés. Rien ne vous empêche de les relire encore afin de corriger d'éventuelles fautes ou de faire des propositions de reformulations de phrases.
 
-- quick_tour/the_architecture               relu par gscorpio, mindTodo
-- quick_tour/the_big_picture                relu par gscorpio, mindTodo
-- quick_tour/the_controller                 relu par gscorpio, mindTodo
+- book/from_flat_php_to_symfony2 par saadtazi, relu par gscorpio
+- quick_tour/the_architecture par gscorpio, relu par gscorpio, mindTodo
+- quick_tour/the_big_picture par gscorpio, relu par gscorpio, mindTodo
+- quick_tour/the_controller par gscorpio, relu par gscorpio, mindTodo
 
