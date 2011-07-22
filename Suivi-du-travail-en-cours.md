@@ -8,18 +8,18 @@ Tous les documents qui n'apparaissent pas ci-dessous restent à traduire.
 
 Ces documents sont pris en charge par une personne et sont donc en cours de traduction.
 
-- book/http_fundamentals         par skeud (2011-07-16)
 - book/page_creation             par naabys et dot-i-fy
-
 - book/installation              par gscorpio
 - book/templating                par gscorpio
 
 
 ## Traductions terminées, à relire
 
+- book/http_fundamentals         par skeud (2011-07-22)
 - quick_tour/the_view
 - book/stable_api                par saadtazi (2011-07-16)
 - book/testing                   par skeud (2011-07-16)
+
 
 ## Traductions finalisées
 
@@ -29,4 +29,3 @@ Ces documents sont finalisés. Rien ne vous empêche de les relire encore afin d
 - quick_tour/the_architecture par gscorpio, relu par gscorpio, mindTodo
 - quick_tour/the_big_picture par gscorpio, relu par gscorpio, mindTodo
 - quick_tour/the_controller par gscorpio, relu par gscorpio, mindTodo
-
