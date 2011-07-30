@@ -16,7 +16,7 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 
 ## Traductions terminées, à relire
 
-- book/http_fundamentals         par skeud (2011-07-22)
+-
 
 
 ## Traductions finalisées
@@ -28,6 +28,7 @@ Ces documents sont finalisés. Rien ne vous empêche de les relire encore afin d
 - book/testing                   par skeud (2011-07-16), relu par gscorpio
 - book/installation              par gscorpio, relu par gscorpio
 - book/from_flat_php_to_symfony2 par saadtazi, relu par gscorpio
+- book/http_fundamentals         par skeud (2011-07-22), relu par gscorpio
 - quick_tour/the_architecture par gscorpio, relu par gscorpio, mindTodo
 - quick_tour/the_big_picture par gscorpio, relu par gscorpio, mindTodo
 - quick_tour/the_controller par gscorpio, relu par gscorpio, mindTodo
