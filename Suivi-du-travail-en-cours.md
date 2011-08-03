@@ -8,7 +8,6 @@ Tous les documents qui n'apparaissent pas ci-dessous restent à traduire.
 
 Ces documents sont pris en charge par une personne et sont donc en cours de traduction.
 
-- book/controller                par skeud (2011-07-22)
 - book/page_creation             par naabys et dot-i-fy
 
 - book/templating                par gscorpio
@@ -16,7 +15,7 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 
 ## Traductions terminées, à relire
 
--
+- book/controller                par skeud (2011-08-03)
 
 
 ## Traductions finalisées
