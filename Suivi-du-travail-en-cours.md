@@ -8,9 +8,11 @@ Tous les documents qui n'apparaissent pas ci-dessous restent à traduire.
 
 Ces documents sont pris en charge par une personne et sont donc en cours de traduction.
 
-- book/security                par saadtazi (2011-08-04)
+- book/forms                     par skeud (2011-08-03)
 
-- book/routing                par skeud (2011-08-03)
+- book/security                  par saadtazi (2011-08-04)
+
+- book/routing                   par skeud (2011-08-03)
 
 - book/page_creation             par naabys et dot-i-fy
 
