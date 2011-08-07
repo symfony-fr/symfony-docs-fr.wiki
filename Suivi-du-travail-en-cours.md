@@ -7,6 +7,7 @@ Tous les documents qui n'apparaissent pas ci-dessous restent à traduire.
 ## Traductions en cours
 
 Ces documents sont pris en charge par une personne et sont donc en cours de traduction.
+
 - book/validation                par jmchanchong (2011-08-07)
 
 - book/forms                     par skeud (2011-08-03)
