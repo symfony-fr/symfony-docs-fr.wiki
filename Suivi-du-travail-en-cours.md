@@ -18,13 +18,12 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 
 - book/templating                par gscorpio
 
-- book/doctrine                  par Gregwar
-
 
 ## Traductions terminées, à relire
 
 - book/controller                par skeud (2011-08-03)
 - book/validation                par jmchanchong (2011-08-07)
+- book/doctrine                  par Gregwar
 
 ## Traductions finalisées
 
