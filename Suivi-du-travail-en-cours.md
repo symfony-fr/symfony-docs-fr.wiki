@@ -20,6 +20,8 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 
 - book/templating                par gscorpio
 
+- book/doctrine                  par Gregwar
+
 
 ## Traductions terminées, à relire
 
