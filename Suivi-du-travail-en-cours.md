@@ -26,7 +26,7 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 ## Traductions terminées, à relire
 
 - book/controller                par skeud (2011-08-03)
-
+- book/validation                par jmchanchong (2011-08-07)
 
 ## Traductions finalisées
 
