@@ -39,3 +39,5 @@ Dans le but d'avoir des traductions harmonisées entre les différentes pages, v
 +-------------------------------+-------------------------------------------------+
 | placeholder                   | paramètre de substitution (ou substitutif)      |
 +-------------------------------+-------------------------------------------------+
+| requirement                   | condition requise                               |
++-------------------------------+-------------------------------------------------+
