@@ -16,8 +16,6 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 
 - book/security                  par saadtazi (2011-08-04)
 
-- book/routing                   par skeud (2011-08-03)
-
 - book/page_creation             par naabys et dot-i-fy
 
 - book/templating                par gscorpio
@@ -28,6 +26,7 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 - book/controller                par skeud (2011-08-03)
 - book/validation                par jmchanchong (2011-08-07)
 - book/doctrine                  par Gregwar
+- book/routing                   par skeud (2011-08-11)
 
 ## Traductions finalisées
 
