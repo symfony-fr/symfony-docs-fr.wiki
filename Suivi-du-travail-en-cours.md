@@ -27,6 +27,7 @@ Ces documents sont pris en charge par une personne et sont donc en cours de trad
 - book/validation                par jmchanchong (2011-08-07)
 - book/doctrine                  par Gregwar
 - book/routing                   par skeud (2011-08-11)
+- book/translation               par jmchanchong
 
 ## Traductions finalisées
 
