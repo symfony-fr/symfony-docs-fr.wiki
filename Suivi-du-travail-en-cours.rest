@@ -1,3 +1,7 @@
+**Mise à jour**
+
+Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **11 novembre 2011**.
+
 **How to**
 
 Cette page présente le travail effectué et le reste à faire concernant les traductions en français de la documentation de Symfony2.
