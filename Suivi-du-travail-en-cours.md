@@ -1,6 +1,6 @@
 **Mise à jour**
 
-Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **4 décembre 2011**.
+Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **24 décembre 2011**.
 
 **How to**
 
@@ -18,3 +18,7 @@ Terminé
 **Quicktour fr translation**
 
 Terminé
+
+** Reference**
+
+Tous les documents situés à la racine du répertoire Reference sont traduits sauf YAML.rst
