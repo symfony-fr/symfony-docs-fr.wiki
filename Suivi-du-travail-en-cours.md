@@ -1,6 +1,6 @@
 **Mise à jour**
 
-Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **24 décembre 2011**.
+Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **14 janvier 2012**.
 
 **How to**
 
