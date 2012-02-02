@@ -19,6 +19,6 @@ Terminé
 
 Terminé
 
-** Reference**
+**Reference**
 
 Gscorpio prend en charge tout ce qui est la racine (References/*) et dans Form (References/forms/*)
