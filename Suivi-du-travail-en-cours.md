@@ -1,6 +1,6 @@
 **Mise à jour**
 
-Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **31 janvier 2012**.
+Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **04 mars 2012**.
 
 **How to**
 
@@ -21,4 +21,5 @@ Terminé
 
 **Reference**
 
+References/forms/types/* : Terminé
 Gscorpio prend en charge tout ce qui est la racine (References/*) et dans Form (References/forms/*)
