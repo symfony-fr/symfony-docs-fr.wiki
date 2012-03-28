@@ -43,6 +43,8 @@ Dans le but d'avoir des traductions harmonisées entre les différentes pages, v
 +-------------------------------+-------------------------------------------------+
 | routing                       | routing  ? (sf 1.4: routage)                    |
 +-------------------------------+-------------------------------------------------+
+| service container             | conteneur de service                            |
++-------------------------------+-------------------------------------------------+
 | template engine               | moteur de templates  ?                          |
 +-------------------------------+-------------------------------------------------+
 | tweak                         | bidouiller, modifier, personnaliser             |
