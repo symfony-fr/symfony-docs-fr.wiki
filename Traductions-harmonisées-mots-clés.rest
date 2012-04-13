@@ -21,11 +21,11 @@ Dans le but d'avoir des traductions harmonisées entre les différentes pages, v
 +-------------------------------+-------------------------------------------------+
 | front controller              | contrôleur frontal                              |
 +-------------------------------+-------------------------------------------------+
-| gateway cache                 | passerelle de cache ??                          |
+| gateway cache                 | passerelle cache                                |
 +-------------------------------+-------------------------------------------------+
-| Helper                        | Helper                                          |
+| Helper                        | Helper  (assistant?)                            |
 +-------------------------------+-------------------------------------------------+
-| layout                        | layout                                          |
+| layout                        | layout  (décorateur?)                           |
 +-------------------------------+-------------------------------------------------+
 | library                       | bibliothèque                                    |
 +-------------------------------+-------------------------------------------------+
@@ -45,7 +45,9 @@ Dans le but d'avoir des traductions harmonisées entre les différentes pages, v
 +-------------------------------+-------------------------------------------------+
 | service container             | conteneur de service                            |
 +-------------------------------+-------------------------------------------------+
-| template engine               | moteur de templates  ?                          |
+| template                      | modèle                                          |
++-------------------------------+-------------------------------------------------+
+| template engine               | moteur de rendu                                 |
 +-------------------------------+-------------------------------------------------+
 | tweak                         | bidouiller, modifier, personnaliser             |
 +-------------------------------+-------------------------------------------------+
