@@ -2,7 +2,7 @@
 
 Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **23 septembre 2012**.
 
-Dernier commit intégré sur**master:**
+Dernier commit intégré sur **master:**
 
 https://github.com/symfony/symfony-docs/commit/65f33b77af38513b3ad5ab5f22b24db1e16da195
 
