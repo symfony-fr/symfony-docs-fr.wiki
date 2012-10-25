@@ -8,6 +8,8 @@ https://github.com/symfony/symfony-docs/commit/65f33b77af38513b3ad5ab5f22b24db1e
 Reste à inclure depuis symfony-docs/master dans symfony-docs-fr/master:
 https://github.com/symfony/symfony-docs/compare/65f33b77af38513b3ad5ab5f22b24db1e16da195...master
 
+--
+
 Dernier commit intégré sur **2.1:**
 https://github.com/symfony/symfony-docs/commit/a10431e64957df74fc51d967785764e6031c0760
 
