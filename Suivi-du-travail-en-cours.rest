@@ -1,20 +1,20 @@
 **Mise à jour**
 
-Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **30 septembre 2012**.
+Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **04 novembre 2012**.
 
 Dernier commit intégré sur **master:**
-https://github.com/symfony/symfony-docs/commit/c3e32f542b8636714ae1fb5db34e3531e0abfd80
+https://github.com/symfony/symfony-docs/commit/2cfcdcb25c7005fd3592455e63f578afc00537e0
 
 Reste à inclure depuis symfony-docs/master dans symfony-docs-fr/master:
-https://github.com/symfony/symfony-docs/compare/c3e32f542b8636714ae1fb5db34e3531e0abfd80...master
+https://github.com/symfony/symfony-docs/compare/2cfcdcb25c7005fd3592455e63f578afc00537e0...master
 
 --
 
 Dernier commit intégré sur **2.1:**
-https://github.com/symfony/symfony-docs/commit/c3e32f542b8636714ae1fb5db34e3531e0abfd80
+https://github.com/symfony/symfony-docs/commit/2cfcdcb25c7005fd3592455e63f578afc00537e0
 
 Reste à inclure depuis symfony-docs/2.1 dans symfony-docs-fr/2.1:
-https://github.com/symfony/symfony-docs/compare/c3e32f542b8636714ae1fb5db34e3531e0abfd80...2.1
+https://github.com/symfony/symfony-docs/compare/2cfcdcb25c7005fd3592455e63f578afc00537e0...2.1
 
 
 **How to**
