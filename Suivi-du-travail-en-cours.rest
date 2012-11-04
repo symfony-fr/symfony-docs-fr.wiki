@@ -3,18 +3,18 @@
 Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **04 novembre 2012**.
 
 Dernier commit intégré sur **master:**
-https://github.com/symfony/symfony-docs/commit/2cfcdcb25c7005fd3592455e63f578afc00537e0
+https://github.com/symfony/symfony-docs/commit/d7013c69df5a96e52f1df0e5652919704b72c0e5
 
 Reste à inclure depuis symfony-docs/master dans symfony-docs-fr/master:
-https://github.com/symfony/symfony-docs/compare/2cfcdcb25c7005fd3592455e63f578afc00537e0...master
+https://github.com/symfony/symfony-docs/compare/d7013c69df5a96e52f1df0e5652919704b72c0e5...master
 
 --
 
 Dernier commit intégré sur **2.1:**
-https://github.com/symfony/symfony-docs/commit/2cfcdcb25c7005fd3592455e63f578afc00537e0
+https://github.com/symfony/symfony-docs/commit/d7013c69df5a96e52f1df0e5652919704b72c0e5
 
 Reste à inclure depuis symfony-docs/2.1 dans symfony-docs-fr/2.1:
-https://github.com/symfony/symfony-docs/compare/2cfcdcb25c7005fd3592455e63f578afc00537e0...2.1
+https://github.com/symfony/symfony-docs/compare/d7013c69df5a96e52f1df0e5652919704b72c0e5...2.1
 
 
 **How to**
