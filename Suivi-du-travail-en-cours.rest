@@ -3,13 +3,13 @@
 Tous les fichiers ont été mis à jour avec le dépot symfony-docs le **16 novembre 2012**.
 
 Dernier commit intégré sur **master:**
-https://github.com/symfony/symfony-docs/commit/7b9733acad0efb81704eb4a6fe8ccf07fd6c0f4d
+https://github.com/symfony/symfony-docs/commit/b32eccebe40ecf1a73279fdb6397a75e23ea7801
 
 
 --
 
 Dernier commit intégré sur **2.1:**
-https://github.com/symfony/symfony-docs/commit/7b9733acad0efb81704eb4a6fe8ccf07fd6c0f4d
+https://github.com/symfony/symfony-docs/commit/b32eccebe40ecf1a73279fdb6397a75e23ea7801
 
 
 
