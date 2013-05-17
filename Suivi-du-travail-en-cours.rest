@@ -23,10 +23,35 @@
 - validation.rst
 
 **Components**
+
 TODO
 
 **Contributing**
-TODO
+
+- code
+- - bugs.rst
+- - index.rst
+- - patches.rst
+- - standards.rst
+- - conventions.rst
+- - license.rst
+- - security.rst
+- - tests.rst
+- - git.rst
+- community
+- - index.rst
+- - irc.rst
+- - other.rst
+- - releases.rst
+- documentation
+- - format.rst
+- - license.rst
+- - overview.rst
+- - standards.rst 
+- - translations.rst
+- - index.rst
+- index.rst
+- map.rst.inc 
 
 **Cookbook**
 
