@@ -257,7 +257,7 @@ TODO
 - - Callback.rst **up-to-date (20 mai 2013)**
 - - CardScheme.rst **up-to-date (20 mai 2013)**
 - - Choice.rst **up-to-date (20 mai 2013)**
-- - Collection.rst
+- - Collection.rst **up-to-date (20 mai 2013)**
 - - Count.rst
 - - Country.rst
 - - Date.rst
