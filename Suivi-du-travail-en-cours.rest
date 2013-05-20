@@ -272,30 +272,30 @@ TODO
 - - IdenticalTo.rst **up-to-date (20 mai 2013)**
 - - Image.rst **up-to-date (20 mai 2013)**
 - - Ip.rst **up-to-date (20 mai 2013)**
-- - Isbn.rst
-- - Issn.rst
-- - Language.rst
-- - Length.rst
-- - LessThan.rst
-- - LessThanOrEqual.rst
-- - Locale.rst
-- - Luhn.rst
-- - NotBlank.rst
-- - NotEqualTo.rst
-- - NotIdenticalTo.rst
-- - NotNull.rst
-- - Null.rst
-- - Range.rst
-- - Regex.rst
-- - Time.rst
-- - True.rst
-- - Type.rst
-- - UniqueEntity.rst
-- - Url.rst
-- - UserPassword.rst
-- - Valid.rst
+- - Isbn.rst **up-to-date (20 mai 2013)**
+- - Issn.rst **up-to-date (20 mai 2013)**
+- - Language.rst **up-to-date (20 mai 2013)**
+- - Length.rst **up-to-date (20 mai 2013)**
+- - LessThan.rst **up-to-date (20 mai 2013)**
+- - LessThanOrEqual.rst **up-to-date (20 mai 2013)**
+- - Locale.rst **up-to-date (20 mai 2013)**
+- - Luhn.rst **up-to-date (20 mai 2013)**
+- - NotBlank.rst **up-to-date (20 mai 2013)**
+- - NotEqualTo.rst **up-to-date (20 mai 2013)**
+- - NotIdenticalTo.rst **up-to-date (20 mai 2013)**
+- - NotNull.rst **up-to-date (20 mai 2013)**
+- - Null.rst **up-to-date (20 mai 2013)**
+- - Range.rst **up-to-date (20 mai 2013)**
+- - Regex.rst **up-to-date (20 mai 2013)**
+- - Time.rst **up-to-date (20 mai 2013)**
+- - True.rst **up-to-date (20 mai 2013)**
+- - Type.rst **up-to-date (20 mai 2013)**
+- - UniqueEntity.rst **up-to-date (20 mai 2013)**
+- - Url.rst **up-to-date (20 mai 2013)**
+- - UserPassword.rst **up-to-date (20 mai 2013)**
+- - Valid.rst **up-to-date (20 mai 2013)**
 - - _comparison-value-option.rst.inc **up-to-date (20 mai 2013)**
-- - map.rst.inc
+- - map.rst.inc **up-to-date (20 mai 2013)**
 
 - Forms
 - - Types
