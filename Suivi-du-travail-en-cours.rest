@@ -245,18 +245,18 @@ TODO
 - - doctrine.rst **up-to-date (no change)**
 - - framework.rst
 - - kernel.rst 
-- - monolog.rst
+- - monolog.rst **up-to-date (no change)**
 - - security.rst
 - - swiftmailer.rst
-- - twig.rst
+- - twig.rst **up-to-date (no change)**
 - - web_profiler.rst
 
 - Constraints
-- - All.rst
-- - Blank.rst
-- - Callback.rst
-- - CardScheme.rst
-- - Choice.rst
+- - All.rst **up-to-date (20 mai 2013)**
+- - Blank.rst **up-to-date (20 mai 2013)**
+- - Callback.rst **up-to-date (20 mai 2013)**
+- - CardScheme.rst **up-to-date (20 mai 2013)**
+- - Choice.rst **up-to-date (20 mai 2013)**
 - - Collection.rst
 - - Count.rst
 - - Country.rst
@@ -294,7 +294,7 @@ TODO
 - - Url.rst
 - - UserPassword.rst
 - - Valid.rst
-- - _comparison-value-option.rst.inc
+- - _comparison-value-option.rst.inc **up-to-date (20 mai 2013)**
 - - map.rst.inc
 
 - Forms
