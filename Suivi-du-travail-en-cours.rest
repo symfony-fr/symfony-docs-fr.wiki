@@ -267,7 +267,7 @@ TODO
 - - False.rst **up-to-date (20 mai 2013)**
 - - File.rst **up-to-date (20 mai 2013)**
 - - GreaterThan.rst **up-to-date (20 mai 2013)**
-- - GreaterThanOrEqual.rstv
+- - GreaterThanOrEqual.rst **up-to-date (20 mai 2013)**
 - - Iban.rst **up-to-date (20 mai 2013)**
 - - IdenticalTo.rst **up-to-date (20 mai 2013)**
 - - Image.rst **up-to-date (20 mai 2013)**
