@@ -241,10 +241,10 @@ TODO
 **Reference**
 
 - Configuration
-- - assetic.rst
-- - doctrine.rst
+- - assetic.rst **up-to-date (no change)**
+- - doctrine.rst **up-to-date (no change)**
 - - framework.rst
-- - kernel.rst
+- - kernel.rst 
 - - monolog.rst
 - - security.rst
 - - swiftmailer.rst
