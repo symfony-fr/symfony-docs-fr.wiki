@@ -258,20 +258,20 @@ TODO
 - - CardScheme.rst **up-to-date (20 mai 2013)**
 - - Choice.rst **up-to-date (20 mai 2013)**
 - - Collection.rst **up-to-date (20 mai 2013)**
-- - Count.rst
-- - Country.rst
-- - Date.rst
-- - DateTime.rst
-- - Email.rst
-- - EqualTo.rst
-- - False.rst
-- - File.rst
-- - GreaterThan.rst
-- - GreaterThanOrEqual.rst
-- - Iban.rst
-- - IdenticalTo.rst
-- - Image.rst
-- - Ip.rst
+- - Count.rst **up-to-date (20 mai 2013)**
+- - Country.rst **up-to-date (20 mai 2013)**
+- - Date.rst **up-to-date (20 mai 2013)**
+- - DateTime.rst **up-to-date (20 mai 2013)**
+- - Email.rst **up-to-date (20 mai 2013)**
+- - EqualTo.rst **up-to-date (20 mai 2013)**
+- - False.rst **up-to-date (20 mai 2013)**
+- - File.rst **up-to-date (20 mai 2013)**
+- - GreaterThan.rst **up-to-date (20 mai 2013)**
+- - GreaterThanOrEqual.rstv
+- - Iban.rst **up-to-date (20 mai 2013)**
+- - IdenticalTo.rst **up-to-date (20 mai 2013)**
+- - Image.rst **up-to-date (20 mai 2013)**
+- - Ip.rst **up-to-date (20 mai 2013)**
 - - Isbn.rst
 - - Issn.rst
 - - Language.rst
