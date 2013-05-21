@@ -129,14 +129,14 @@ TODO
 - - create_custom_field_type.rst
 - - create_form_type_extension.rst
 - - data_transformers.rst
-- - direct_submit.rst ** new **
+- - direct_submit.rst **new**
 - - dynamic_form_modification.rst
 - - form_collections.rst
 - - form_customization.rst
 - - index.rst
-- - inherit_data_option.rst ** new **
-- - unit_testing.rst ** new **
-- - use_empty_data.rst ** new **
+- - inherit_data_option.rst **new**
+- - unit_testing.rst **new**
+- - use_empty_data.rst **new**
 
 - Logging
 - - channels_handlers.rst
