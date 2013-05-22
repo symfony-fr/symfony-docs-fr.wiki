@@ -344,15 +344,15 @@ TODO
 - - - - with_seconds.rst.inc **up-to-date (22 mai 2013)**
 - - - - years.rst.inc **up-to-date (22 mai 2013)**
 - - - birthday.rst **up-to-date (22 mai 2013)**
-- - - button.rst
-- - - checkbox.rst
-- - - choice.rst
-- - - collection.rst
-- - - country.rst
-- - - date.rst
-- - - datetime.rst
-- - - email.rst
-- - - entity.rst
+- - - button.rst **up-to-date (22 mai 2013)**
+- - - checkbox.rst **up-to-date (22 mai 2013)**
+- - - choice.rst **up-to-date (22 mai 2013)**
+- - - collection.rst **up-to-date (22 mai 2013)**
+- - - country.rst **up-to-date (22 mai 2013)**
+- - - date.rst **up-to-date (22 mai 2013)**
+- - - datetime.rst **up-to-date (22 mai 2013)**
+- - - email.rst **up-to-date (22 mai 2013)**
+- - - entity.rst **up-to-date (22 mai 2013)**
 - - - field.rst
 - - - file.rst
 - - - form.rst
