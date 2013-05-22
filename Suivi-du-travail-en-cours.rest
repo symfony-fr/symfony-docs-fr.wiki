@@ -136,7 +136,7 @@ TODO
 - - index.rst
 - - inherit_data_option.rst **new**
 - - unit_testing.rst **new**
-- - use_empty_data.rst **new**
+- - use_empty_data.rst **up-to-date 22 mai 2013**
 
 - Logging
 - - channels_handlers.rst
