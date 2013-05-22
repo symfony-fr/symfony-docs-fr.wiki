@@ -318,32 +318,32 @@ TODO
 - - - - days.rst.inc **up-to-date (20 mai 2013)**
 - - - - disabled.rst.inc **up-to-date (20 mai 2013)**
 - - - - empty_data.rst.inc **up-to-date (20 mai 2013)**
-- - - - empty_value.rst.inc
-- - - - error_bubbling.rst.inc
-- - - - expanded.rst.inc
-- - - - grouping.rst.inc
-- - - - hours.rst.inc
-- - - - inherit_data.rst.inc
-- - - - invalid_message.rst.inc
-- - - - invalid_message_parameters.rst.inc
-- - - - label.rst.inc
-- - - - mapped.rst.inc
-- - - - max_length.rst.inc
-- - - - minutes.rst.inc
-- - - - months.rst.inc
-- - - - multiple.rst.inc
-- - - - preferred_choices.rst.inc
-- - - - property_path.rst.inc
-- - - - read_only.rst.inc
-- - - - required.rst.inc
-- - - - seconds.rst.inc
-- - - - select_how_rendered.rst.inc
-- - - - translation_domain.rst.inc
-- - - - trim.rst.inc
-- - - - user_timezone.rst.inc
-- - - - with_seconds.rst.inc
-- - - - years.rst.inc
-- - - birthday.rst
+- - - - empty_value.rst.inc **up-to-date (22 mai 2013)**
+- - - - error_bubbling.rst.inc **up-to-date (22 mai 2013)**
+- - - - expanded.rst.inc **up-to-date (22 mai 2013)**
+- - - - grouping.rst.inc **up-to-date (22 mai 2013)**
+- - - - hours.rst.inc **up-to-date (22 mai 2013)**
+- - - - inherit_data.rst.inc **up-to-date (22 mai 2013)**
+- - - - invalid_message.rst.inc **up-to-date (22 mai 2013)**
+- - - - invalid_message_parameters.rst.inc **up-to-date (22 mai 2013)**
+- - - - label.rst.inc **up-to-date (22 mai 2013)**
+- - - - mapped.rst.inc **up-to-date (22 mai 2013)**
+- - - - max_length.rst.inc **up-to-date (22 mai 2013)**
+- - - - minutes.rst.inc **up-to-date (22 mai 2013)**
+- - - - months.rst.inc **up-to-date (22 mai 2013)**
+- - - - multiple.rst.inc **up-to-date (22 mai 2013)**
+- - - - preferred_choices.rst.inc **up-to-date (22 mai 2013)**
+- - - - property_path.rst.inc **up-to-date (22 mai 2013)**
+- - - - read_only.rst.inc **up-to-date (22 mai 2013)**
+- - - - required.rst.inc **up-to-date (22 mai 2013)**
+- - - - seconds.rst.inc **up-to-date (22 mai 2013)**
+- - - - select_how_rendered.rst.inc **up-to-date (22 mai 2013)**
+- - - - translation_domain.rst.inc **up-to-date (22 mai 2013)**
+- - - - trim.rst.inc **up-to-date (22 mai 2013)**
+- - - - user_timezone.rst.inc **up-to-date (22 mai 2013)**
+- - - - with_seconds.rst.inc **up-to-date (22 mai 2013)**
+- - - - years.rst.inc **up-to-date (22 mai 2013)**
+- - - birthday.rst **up-to-date (22 mai 2013)**
 - - - button.rst
 - - - checkbox.rst
 - - - choice.rst
