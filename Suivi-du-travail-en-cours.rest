@@ -353,32 +353,32 @@ TODO
 - - - datetime.rst **up-to-date (22 mai 2013)**
 - - - email.rst **up-to-date (22 mai 2013)**
 - - - entity.rst **up-to-date (22 mai 2013)**
-- - - field.rst
-- - - file.rst
-- - - form.rst
-- - - hidden.rst
-- - - integer.rst
-- - - language.rst
-- - - locale.rst
-- - - map.rst.inc
-- - - money.rst
-- - - number.rst
-- - - password.rst
-- - - percent.rst
-- - - radio.rst
-- - - repeated.rst
-- - - reset.rst
-- - - search.rst
-- - - submit.rst
-- - - text.rst
-- - - textarea.rst
-- - - time.rst
-- - - timezone.rst
-- - - url.rst
+- - - field.rst **up-to-date (25 mai 2013)**
+- - - file.rst **up-to-date (25 mai 2013)**
+- - - form.rst **up-to-date (25 mai 2013)**
+- - - hidden.rst **up-to-date (25 mai 2013)**
+- - - integer.rst **up-to-date (25 mai 2013)**
+- - - language.rst **up-to-date (25 mai 2013)**
+- - - locale.rst **up-to-date (25 mai 2013)**
+- - - map.rst.inc **up-to-date (25 mai 2013)**
+- - - money.rst **up-to-date (25 mai 2013)**
+- - - number.rst **up-to-date (25 mai 2013)**
+- - - password.rst **up-to-date (25 mai 2013)**
+- - - percent.rst **up-to-date (25 mai 2013)**
+- - - radio.rst **up-to-date (25 mai 2013)**
+- - - repeated.rst **up-to-date (25 mai 2013)**
+- - - reset.rst **up-to-date (25 mai 2013)**
+- - - search.rst **up-to-date (25 mai 2013)**
+- - - submit.rst **up-to-date (25 mai 2013)**
+- - - text.rst **up-to-date (25 mai 2013)**
+- - - textarea.rst **up-to-date (25 mai 2013)**
+- - - time.rst **up-to-date (25 mai 2013)**
+- - - timezone.rst **up-to-date (25 mai 2013)**
+- - - url.rst **up-to-date (25 mai 2013)**
 - - twig_reference.rst
-- - types.rst
+- - types.rst **up-to-date (25 mai 2013)**
 - constraints.rst
-- dic_tags.rst
+- dic_tags.rst **up-to-date (25 mai 2013)**
 - index.rst
 - map.rst.inc
 - requirements.rst
