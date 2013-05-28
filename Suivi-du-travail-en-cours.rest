@@ -2,7 +2,7 @@
 
 - controller.rst   **up-to-date (07 mai 2013)**
 - doctrine.rst **up-to-date (14 mai 2013)**
-- forms.rst
+- forms.rst **up-to-date (28 mai 2013)**
 - from_flat_php_to_symfony2.rst
 - http_cache.rst
 - http_fundamentals.rst
