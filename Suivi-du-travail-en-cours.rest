@@ -375,7 +375,7 @@ TODO
 - - - time.rst **up-to-date (25 mai 2013)**
 - - - timezone.rst **up-to-date (25 mai 2013)**
 - - - url.rst **up-to-date (25 mai 2013)**
-- - twig_reference.rst
+- - twig_reference.rst **up-to-date (28 mai 2013)**
 - - types.rst **up-to-date (25 mai 2013)**
 - constraints.rst
 - dic_tags.rst **up-to-date (25 mai 2013)**
