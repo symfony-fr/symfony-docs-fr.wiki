@@ -244,7 +244,7 @@ TODO
 - - assetic.rst **up-to-date (no change)**
 - - doctrine.rst **up-to-date (no change)**
 - - framework.rst
-- - kernel.rst 
+- - kernel.rst **up-to-date (31 05 2013)**
 - - monolog.rst **up-to-date (no change)**
 - - security.rst
 - - swiftmailer.rst
