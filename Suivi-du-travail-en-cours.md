@@ -246,10 +246,10 @@ TODO
 - - framework.rst **up-to-date (31 05 2013)**
 - - kernel.rst **up-to-date (31 05 2013)**
 - - monolog.rst **up-to-date (31 05 2013)**
-- - security.rst
-- - swiftmailer.rst
+- - security.rst  **up-to-date (04 juin 2013)**
+- - swiftmailer.rst  **up-to-date (04 juin 2013)**
 - - twig.rst **up-to-date (31 05 2013)**
-- - web_profiler.rst
+- - web_profiler.rst  **up-to-date (04 juin 2013)**
 
 - Constraints
 - - All.rst **up-to-date (20 mai 2013)**
