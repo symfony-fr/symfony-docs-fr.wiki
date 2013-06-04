@@ -1,9 +1,9 @@
 **Book**
 
-- controller.rst   **up-to-date (07 mai 2013)**
+- controller.rst   **up-to-date (04 juin 2013)**
 - doctrine.rst **up-to-date (14 mai 2013)**
 - forms.rst **up-to-date (28 mai 2013)**
-- from_flat_php_to_symfony2.rst
+- from_flat_php_to_symfony2.rst  **up-to-date (04 juin 2013)**
 - http_cache.rst
 - http_fundamentals.rst
 - index.rst
