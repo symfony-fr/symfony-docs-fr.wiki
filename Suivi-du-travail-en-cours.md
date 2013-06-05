@@ -25,20 +25,6 @@
 **Components**
 
 - config
-- - class_loader.rst
-- - css_selector.rst
-- - dom_crawler.rst
-- - filesystem.rst
-- - index.rst
-- - locale.rst
-- - map.rst.inc
-- - process.rst
-- - routing.rst
-- - serializer.rst
-- - templating.rst
-- - yaml.rst
-
-- config
 - - caching.rst
 - - definition.rst
 - - index.rst
