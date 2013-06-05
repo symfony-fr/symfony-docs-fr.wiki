@@ -56,8 +56,8 @@ TODO
 **Cookbook**
 
 - Assetic
-- - apply_to_option.rst
-- - asset_management.rst
+- - apply_to_option.rst **en cours**
+- - asset_management.rst **en cours**
 - - index.rst
 - - jpeg_optimize.rst
 - - yuicompressor.rst
