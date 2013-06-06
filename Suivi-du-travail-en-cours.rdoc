@@ -113,8 +113,8 @@
 **Cookbook**
 
 - Assetic
-- - apply_to_option.rst **en cours**
-- - asset_management.rst **en cours**
+- - apply_to_option.rst **update 06/06/13**
+- - asset_management.rst **update 06/06/13**
 - - index.rst
 - - jpeg_optimize.rst
 - - yuicompressor.rst
@@ -136,7 +136,7 @@
 - Configuration
 - - apache_router.rst
 - - environments.rst
-- - external_parameters.rstweaverryan]
+- - external_parameters.rst
 - - front_controllers_and_kernel.rst
 - - index.rst
 - - override_dir_structure.rst
