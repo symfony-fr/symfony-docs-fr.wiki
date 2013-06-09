@@ -32,6 +32,7 @@
 - - resources.rst
 
 - console
+- - events.rst **new**
 - - index.rst
 - - introduction.rst
 - - single_command_tool.rst
@@ -42,14 +43,18 @@
 - - formatterhelper.rst
 - - index.rst
 - - map.rst.inc
+- - progresshelper.rst **new**
+- - tablehelper.rst **new**
 
 - dependency_injection
 - - advanced.rst
 - - compilation.rst
+- - configurators.rst **new**
 - - definitions.rst
 - - factories.rst
 - - index.rst
 - - introduction.rst
+- - parameters.rst **new**
 - - parentservices.rst
 - - tags.rst
 - - types.rst
@@ -66,22 +71,51 @@
 - - introduction.rst
 - - sessions.rst
 - - session_configuration.rst
+- - session_php_bridge.rst **new**
 - - session_testing.rst
+- - trusting_proxies.rst **new**
+
+- http_kernel **new section**
+- - index.rst 	
+- - introduction.rst 
+
+- property_access **new section**
+- - index.rst 	
+- - introduction.rst 
+
+- routing  **new section**
+- - index.rst 	
+- - introduction.rst 
+- - hostname_pattern.rst 
+
+- security  **new section**
+- - authentication.rst 
+- - authorization.rst 
+- - firewall.rst 
+- - index.rst 
+- - introduction.rst 
+
+- yaml **new section**
+- - index.rst 
+- - introduction.rst 
+- - yaml_format.rst 
 
 - root directory
 - - class_loader.rst
 - - css_selector.rst
+- - debug.rst **new**
 - - dom_crawler.rst
 - - filesystem.rst
 - - finder.rst
 - - index.rst
-- - locale.rst
+- - intl.rst **new**
 - - map.rst.inc
+- - options_resolver.rst **new**
 - - process.rst
-- - routing.rst
 - - serializer.rst
+- - stopwatch.rst **new**
 - - templating.rst
-- - yaml.rst
+- - using_components.rst **update 09 06 2013**
 
 **Contributing**
 
