@@ -24,7 +24,7 @@
 
 **Components**
 
-- config
+- config **section config is up to date 09 06 2013**
 - - caching.rst
 - - definition.rst
 - - index.rst
