@@ -32,19 +32,18 @@
 - - resources.rst
 
 - console
+- - - helpers
+- - - - dialoghelper.rst
+- - - - formatterhelper.rst
+- - - - index.rst
+- - - - map.rst.inc
+- - - - progresshelper.rst **new**
+- - - - tablehelper.rst **new**
 - - events.rst **new**
 - - index.rst
 - - introduction.rst
 - - single_command_tool.rst
 - - usage.rst
-
-- console/helpers
-- - dialoghelper.rst
-- - formatterhelper.rst
-- - index.rst
-- - map.rst.inc
-- - progresshelper.rst **new**
-- - tablehelper.rst **new**
 
 - dependency_injection
 - - advanced.rst
