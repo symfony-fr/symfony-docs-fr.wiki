@@ -330,7 +330,7 @@
 
 - - console **section console is up to date 16 06 2013**
 - - - progress.png
-- - - table.png 
+- - - table.png
 
 - - http_kernel
 - - - 01-workflow.png 
@@ -367,7 +367,6 @@
 - - release-process.jpg 
 - - request-flow.png 
 
-
 **Quick Tour**
 
 - index.rst
@@ -376,13 +375,12 @@
 - the_controller.rst
 - the_view.rst
 
-
-** all Reference is up to date 16 06 2013
+** all Reference is up to date 15 06 2013
 **Reference**
 
 **General**
-CONTRIBUTING.md
-README.markdown
-glossary.rst
-index.rst
-redirection_map
+- CONTRIBUTING.md
+- README.markdown
+- glossary.rst
+- index.rst
+- redirection_map
