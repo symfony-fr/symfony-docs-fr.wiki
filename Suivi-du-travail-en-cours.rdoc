@@ -27,20 +27,8 @@
 - config **section config is up to date 16 06 2013**
 
 - console **section console is up to date 16 06 2013**
-- - - helpers
-- - - - dialoghelper.rst
-- - - - formatterhelper.rst
-- - - - index.rst
-- - - - map.rst.inc
-- - - - progresshelper.rst
-- - - - tablehelper.rst
-- - events.rst **in translate**
-- - index.rst
-- - introduction.rst
-- - single_command_tool.rst
-- - usage.rst
 
-- dependency_injection
+- dependency_injection **in progress**
 - - advanced.rst
 - - compilation.rst
 - - configurators.rst **new**
