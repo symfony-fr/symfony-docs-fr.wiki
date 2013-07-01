@@ -29,18 +29,19 @@
 - console **section console is up to date 16 06 2013**
 
 - dependency_injection **in progress**
-- - advanced.rst
-- - compilation.rst
-- - configurators.rst **new**
-- - definitions.rst
-- - factories.rst
-- - index.rst
-- - introduction.rst
-- - parameters.rst **new**
-- - parentservices.rst
-- - tags.rst
-- - types.rst
-- - workflow.rst
+- - advanced.rst ok
+- - compilation.rst **in progress**
+- - configurators.rst ok
+- - definitions.rst ok
+- - factories.rst ok
+- - index.rst ok
+- - introduction.rst ok
+- - lazy_services.rst ok
+- - parameters.rst ok
+- - parentservices.rst **in progress**
+- - tags.rst ok
+- - types.rst ok
+- - workflow.rst ok
 
 - event_dispatcher
 - - container_aware_dispatcher.rst
