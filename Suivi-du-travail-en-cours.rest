@@ -364,8 +364,12 @@
 - the_controller.rst
 - the_view.rst
 
-** all Reference is up to date 15 06 2013
-**Reference**
+- Reference
+- - configuration ** up to date 15 06 2013 **
+- - constraints ** up to date 15 06 2013 **
+- - forms ** up to date 05 07 2013 ** (only types/*)
+- other files ** up to date 05 07 2013 **
+
 
 **General**
 - CONTRIBUTING.md
